@@ -1,0 +1,3 @@
+- synthetic data only
+- simplified assumptions
+- no real network graph dynamics
